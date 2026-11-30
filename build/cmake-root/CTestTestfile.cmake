@@ -1,0 +1,8 @@
+# CMake generated Testfile for 
+# Source directory: C:/Users/97002/Documents/MicroBitV1
+# Build directory: C:/Users/97002/Documents/MicroBitV1/build/cmake-root
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("ym/microbit")
+subdirs("source")

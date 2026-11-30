@@ -1,0 +1,20 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/microbit/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/microbit-dal/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/mbed-classic/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/mbed-classic/existing/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/ble/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/ble/source/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/ble-nrf51822/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/ble-nrf51822/source/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/nrf51-sdk/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/nrf51-sdk/source/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/microbit-dal/source/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/ym/microbit/source/cmake_install.cmake",
+		"C:/Users/97002/Documents/MicroBitV1/build/cmake-root/source/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
