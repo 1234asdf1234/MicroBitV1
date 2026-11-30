@@ -6,9 +6,9 @@ project(nrf51-sdk)
 
 # include root directories of all components we depend on (directly and
 # indirectly, including ourself)
-include_directories("C:/Microbit/MicroBitV1Template")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic")
+include_directories("${YOTTA_PROJECT_ROOT}")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/mbed-classic")
 
 
 # recurse into dependencies that aren't built elsewhere
@@ -18,35 +18,35 @@ include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic")
 # And others (typically CMSIS implementations) need to export non-system header
 # files. Please don't use this facility. Please. It's much, much better to fix
 # implementations that import these headers to import them using the full path.
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_radio_notification")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_services/ble_dfu")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/common")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager/config")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/peer_manager")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/device")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/ble_flash")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/delay")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/hal")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage/config")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu/hci_transport")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/crc16")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/hci")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/scheduler")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/timer")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/util")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fds")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fstorage")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/experimental_section_vars")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/common/softdevice_handler")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/s130/headers")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/toolchain")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic/api")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic/hal")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal")
-include_directories("C:/Microbit/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_radio_notification")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_services/ble_dfu")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/common")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager/config")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/peer_manager")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/device")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/ble_flash")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/delay")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/hal")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage/config")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu/hci_transport")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/crc16")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/hci")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/scheduler")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/timer")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/util")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fds")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fstorage")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/experimental_section_vars")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/common/softdevice_handler")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/s130/headers")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/nrf51-sdk/source/nordic_sdk/components/toolchain")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/mbed-classic/api")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/mbed-classic/hal")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/mbed-classic/targets/hal")
+include_directories("${YOTTA_PROJECT_ROOT}/yotta_modules/mbed-classic/targets/cmsis")
 
 
 # modules with custom CMake build systems may append to the
@@ -70,7 +70,7 @@ set(YOTTA_MODULE_NAME nrf51-sdk)
 # add_subdirectory because the directories referred to here exist in the source
 # tree, not the working directory
 add_subdirectory(
-    "C:/Microbit/MicroBitV1Template/build/bbc-microbit-classic-gcc/ym/nrf51-sdk/source"
+    "${YOTTA_BUILD_ROOT}/ym/nrf51-sdk/source"
     "${CMAKE_BINARY_DIR}/ym/nrf51-sdk/source"
 )
 

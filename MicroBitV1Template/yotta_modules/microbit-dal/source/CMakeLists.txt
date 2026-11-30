@@ -1,7 +1,7 @@
 # This file is no longer auto-generated to make the repository builds with GCC
 # and ARMCC no matter what.
 
-cmake_minimum_required(VERSION 2.8.12)
+cmake_minimum_required(VERSION 3.10)
 
 enable_language(ASM)
 
@@ -111,9 +111,10 @@ target_link_libraries(microbit-dal
 )
 
 if(CMAKE_COMPILER_IS_GNUCC)
-    message("suppressing ALL warnings from mbed-classic, ble, ble-nrf51822 & nrf51-sdk")
+    message("suppressing ALL warnings from yotta library targets")
     target_compile_options(mbed-classic PRIVATE "-w")
     target_compile_options(ble PRIVATE "-w")
     target_compile_options(ble-nrf51822 PRIVATE "-w")
     target_compile_options(nrf51-sdk PRIVATE "-w")
+    target_compile_options(microbit-dal PRIVATE "-w")
 endif()

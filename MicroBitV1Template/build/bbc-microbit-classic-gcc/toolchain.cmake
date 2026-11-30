@@ -5,5 +5,5 @@ if(YOTTA_META_TOOLCHAIN_FILE_INCLUDED)
 endif()
 set(YOTTA_META_TOOLCHAIN_FILE_INCLUDED 1)
 
-include("C:/Microbit/MicroBitV1Template/yotta_targets/mbed-gcc/CMake/toolchain.cmake")
-include("C:/Microbit/MicroBitV1Template/yotta_targets/bbc-microbit-classic-gcc/CMake/toolchain.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/../../yotta_targets/mbed-gcc/CMake/toolchain.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/../../yotta_targets/bbc-microbit-classic-gcc/CMake/toolchain.cmake")

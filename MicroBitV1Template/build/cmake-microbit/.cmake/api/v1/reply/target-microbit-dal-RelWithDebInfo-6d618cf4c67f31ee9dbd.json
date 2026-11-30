@@ -1,0 +1,1727 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "ym/microbit-dal/source/microbit-dal.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"target_compile_options",
+			"target_compile_definitions",
+			"include_directories",
+			"include",
+			"project"
+		],
+		"files" : 
+		[
+			"C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/CMakeLists.txt",
+			"ym/microbit-dal/CMakeLists.txt",
+			"C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_targets/mbed-gcc/CMake/Platform/mbedOS.cmake",
+			"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 100,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 107,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 119,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 122,
+				"parent" : 4
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 6,
+				"file" : 4,
+				"line" : 77,
+				"parent" : 6
+			},
+			{
+				"file" : 3,
+				"parent" : 7
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 32,
+				"parent" : 8
+			},
+			{
+				"file" : 2,
+				"parent" : 9
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 17,
+				"parent" : 10
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 92,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 93,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 94,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 95,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 96,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 97,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 98,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 99,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 40,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 41,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 42,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 43,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 44,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 45,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 46,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 47,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 48,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 49,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 50,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 51,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 52,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 53,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 55,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 56,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 57,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 58,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 59,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 60,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 61,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 62,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 64,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 65,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 66,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 67,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 68,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 69,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 70,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 71,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 72,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 73,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 74,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 75,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 76,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 83,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "mbed-classic::@3fdc66455ea32e99724f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble::@015190c628f62791027a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble-nrf51822::@a4badc6f30bbd0eb61c0"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-fno-exceptions -fno-unwind-tables -ffunction-sections -fdata-sections -Wall -Wextra -fno-rtti -fno-threadsafe-statics -mcpu=cortex-m0 -mthumb -D__thumb2__ -std=c++11 -fwrapv -DMICROBIT_DAL_VERSION=\\\"2.1.1-main-g3382dfa\\\" -Os -g -gdwarf-3 -DNDEBUG   -DTOOLCHAIN_GCC -DTOOLCHAIN_GCC_ARM -DMBED_OPERATORS -DNRF51 -DTARGET_NORDIC -DTARGET_M0 -D__MBED__=1 -DMCU_NORDIC_16K -DTARGET_NRF51_MICROBIT -DTARGET_MCU_NORDIC_16K -DTARGET_MCU_NRF51_16K_S110  -DTARGET_NRF_LFCLK_RC -DTARGET_MCU_NORDIC_16K -D__CORTEX_M0 -DARM_MATH_CM0 -include \"C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/bbc-microbit-classic-gcc/yotta_config.h\""
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-w"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "YOTTA_MODULE_NAME=microbit-dal"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 11,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/cmake-microbit/generated/include"
+				},
+				{
+					"backtrace" : 12,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/bbc-microbit-classic-gcc"
+				},
+				{
+					"backtrace" : 13,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/core"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/types"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/drivers"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/bluetooth"
+				},
+				{
+					"backtrace" : 24,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/platform"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/api"
+				},
+				{
+					"backtrace" : 26,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/hal"
+				},
+				{
+					"backtrace" : 27,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal"
+				},
+				{
+					"backtrace" : 28,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis"
+				},
+				{
+					"backtrace" : 29,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/btle"
+				},
+				{
+					"backtrace" : 30,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/btle/custom"
+				},
+				{
+					"backtrace" : 31,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/common"
+				},
+				{
+					"backtrace" : 32,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_radio_notification"
+				},
+				{
+					"backtrace" : 33,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_services/ble_dfu"
+				},
+				{
+					"backtrace" : 34,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/common"
+				},
+				{
+					"backtrace" : 35,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager"
+				},
+				{
+					"backtrace" : 36,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager/config"
+				},
+				{
+					"backtrace" : 37,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/peer_manager"
+				},
+				{
+					"backtrace" : 38,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/device"
+				},
+				{
+					"backtrace" : 39,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/ble_flash"
+				},
+				{
+					"backtrace" : 40,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/delay"
+				},
+				{
+					"backtrace" : 41,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/hal"
+				},
+				{
+					"backtrace" : 42,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage"
+				},
+				{
+					"backtrace" : 43,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage/config"
+				},
+				{
+					"backtrace" : 44,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu"
+				},
+				{
+					"backtrace" : 45,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu/hci_transport"
+				},
+				{
+					"backtrace" : 46,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/crc16"
+				},
+				{
+					"backtrace" : 47,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/hci"
+				},
+				{
+					"backtrace" : 48,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/scheduler"
+				},
+				{
+					"backtrace" : 49,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/timer"
+				},
+				{
+					"backtrace" : 50,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/util"
+				},
+				{
+					"backtrace" : 51,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fds"
+				},
+				{
+					"backtrace" : 52,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fstorage"
+				},
+				{
+					"backtrace" : 53,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/experimental_section_vars"
+				},
+				{
+					"backtrace" : 54,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/common/softdevice_handler"
+				},
+				{
+					"backtrace" : 55,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/s130/headers"
+				},
+				{
+					"backtrace" : 56,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/toolchain"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822/TOOLCHAIN_GCC_ARM"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822/TOOLCHAIN_GCC_ARM/TARGET_MCU_NRF51_16K_S110"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/crc16"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/scheduler"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/util"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/s110_nrf51822_8_0_0"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/s130_nrf51822_1_0_0"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/TARGET_NRF51_MICROBIT"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-fno-exceptions -fno-unwind-tables -x assembler-with-cpp -mcpu=cortex-m0 -mthumb -D__thumb2__ -Os -g -gdwarf-3 -DNDEBUG -O2 -g -DNDEBUG   -DTOOLCHAIN_GCC -DTOOLCHAIN_GCC_ARM -DMBED_OPERATORS -DNRF51 -DTARGET_NORDIC -DTARGET_M0 -D__MBED__=1 -DMCU_NORDIC_16K -DTARGET_NRF51_MICROBIT -DTARGET_MCU_NORDIC_16K -DTARGET_MCU_NRF51_16K_S110  -DTARGET_NRF_LFCLK_RC -DTARGET_MCU_NORDIC_16K -D__CORTEX_M0 -DARM_MATH_CM0 -include \"C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/bbc-microbit-classic-gcc/yotta_config.h\""
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-w"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "YOTTA_MODULE_NAME=microbit-dal"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 11,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/cmake-microbit/generated/include"
+				},
+				{
+					"backtrace" : 12,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/bbc-microbit-classic-gcc"
+				},
+				{
+					"backtrace" : 13,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/core"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/types"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/drivers"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/bluetooth"
+				},
+				{
+					"backtrace" : 24,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/inc/platform"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/api"
+				},
+				{
+					"backtrace" : 26,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/hal"
+				},
+				{
+					"backtrace" : 27,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal"
+				},
+				{
+					"backtrace" : 28,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis"
+				},
+				{
+					"backtrace" : 29,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/btle"
+				},
+				{
+					"backtrace" : 30,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/btle/custom"
+				},
+				{
+					"backtrace" : 31,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/ble-nrf51822/source/common"
+				},
+				{
+					"backtrace" : 32,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_radio_notification"
+				},
+				{
+					"backtrace" : 33,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/ble_services/ble_dfu"
+				},
+				{
+					"backtrace" : 34,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/common"
+				},
+				{
+					"backtrace" : 35,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager"
+				},
+				{
+					"backtrace" : 36,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/device_manager/config"
+				},
+				{
+					"backtrace" : 37,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/ble/peer_manager"
+				},
+				{
+					"backtrace" : 38,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/device"
+				},
+				{
+					"backtrace" : 39,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/ble_flash"
+				},
+				{
+					"backtrace" : 40,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/delay"
+				},
+				{
+					"backtrace" : 41,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/hal"
+				},
+				{
+					"backtrace" : 42,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage"
+				},
+				{
+					"backtrace" : 43,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/drivers_nrf/pstorage/config"
+				},
+				{
+					"backtrace" : 44,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu"
+				},
+				{
+					"backtrace" : 45,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/bootloader_dfu/hci_transport"
+				},
+				{
+					"backtrace" : 46,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/crc16"
+				},
+				{
+					"backtrace" : 47,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/hci"
+				},
+				{
+					"backtrace" : 48,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/scheduler"
+				},
+				{
+					"backtrace" : 49,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/timer"
+				},
+				{
+					"backtrace" : 50,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/util"
+				},
+				{
+					"backtrace" : 51,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fds"
+				},
+				{
+					"backtrace" : 52,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/fstorage"
+				},
+				{
+					"backtrace" : 53,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/libraries/experimental_section_vars"
+				},
+				{
+					"backtrace" : 54,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/common/softdevice_handler"
+				},
+				{
+					"backtrace" : 55,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/softdevice/s130/headers"
+				},
+				{
+					"backtrace" : 56,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/nrf51-sdk/source/nordic_sdk/components/toolchain"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822/TOOLCHAIN_GCC_ARM"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/cmsis/TARGET_NORDIC/TARGET_MCU_NRF51822/TOOLCHAIN_GCC_ARM/TARGET_MCU_NRF51_16K_S110"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/crc16"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/scheduler"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/nordic_sdk/components/libraries/util"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/s110_nrf51822_8_0_0"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/Lib/s130_nrf51822_1_0_0"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/mbed-classic/targets/hal/TARGET_NORDIC/TARGET_MCU_NRF51822/TARGET_NRF51_MICROBIT"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				56
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "ble::@015190c628f62791027a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "mbed-classic::@3fdc66455ea32e99724f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "nrf51-sdk::@5c2ac8ce7979c3dd4d87"
+		}
+	],
+	"id" : "microbit-dal::@fed738ebda5154fc227e",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "mbed-classic::@3fdc66455ea32e99724f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble::@015190c628f62791027a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble-nrf51822::@a4badc6f30bbd0eb61c0"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "mbed-classic::@3fdc66455ea32e99724f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble::@015190c628f62791027a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble-nrf51822::@a4badc6f30bbd0eb61c0"
+		}
+	],
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "mbed-classic::@3fdc66455ea32e99724f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble::@015190c628f62791027a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "ble-nrf51822::@a4badc6f30bbd0eb61c0"
+		}
+	],
+	"name" : "microbit-dal",
+	"nameOnDisk" : "microbit-dal.a",
+	"paths" : 
+	{
+		"build" : "ym/microbit-dal/source",
+		"source" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				56
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MemberFunctionCallback.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitCompat.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitDevice.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitFiber.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitFont.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitHeapAllocator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitListener.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitSystemTimer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/core/MicroBitUtil.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/CoordinateSystem.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/ManagedString.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/MicroBitEvent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/MicroBitImage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/PacketBuffer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/types/RefCounted.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/DynamicPwm.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitAccelerometer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitCompass.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitCompassCalibrator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitDisplay.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitI2C.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitIO.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitLightSensor.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitMessageBus.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitMultiButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitPin.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitQuadratureDecoder.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitRadio.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitRadioDatagram.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitRadioEvent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitSerial.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitStorage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitThermometer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/TimedInterruptIn.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitFlash.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitFile.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitFileSystem.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/FXOS8700.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MMA8653.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MAG3110.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/LSM303Accelerometer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/LSM303Magnetometer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/drivers/MicroBitMemoryMap.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitAccelerometerService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitBLEManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitButtonService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitDFUService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitEddystone.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitEventService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitIOPinService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitLEDService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitMagnetometerService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitTemperatureService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitUARTService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/yotta_modules/microbit-dal/source/bluetooth/MicroBitPartialFlashingService.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/97002/Documents/MicroBitV1/MicroBitV1Template/build/cmake-microbit/ym/microbit-dal/source/asm/CortexContextSwitch.s",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

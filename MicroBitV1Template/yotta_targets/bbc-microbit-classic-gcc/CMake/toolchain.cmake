@@ -24,18 +24,25 @@ set(CMAKE_EXE_LINKER_FLAGS_INIT    "${CMAKE_EXE_LINKER_FLAGS_INIT} -mcpu=cortex-
 # used by the apply_target_rules function below:
 set(NRF51822_SOFTDEVICE_HEX_FILE "${CMAKE_CURRENT_LIST_DIR}/../softdevice/s110_nrf51822_8.0.0_softdevice.hex")
 set(NRF51822_BOOTLOADER_HEX_FILE "${CMAKE_CURRENT_LIST_DIR}/../bootloader/BLE_BOOTLOADER_RESERVED.hex")
+if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Windows")
+    set(NRF51822_SREC_CAT "${CMAKE_CURRENT_LIST_DIR}/srec_cat.exe")
+else()
+    find_program(NRF51822_SREC_CAT srec_cat)
+endif()
 
 # define a function for yotta to apply target-specific rules to build products,
 # in our case we need to convert the built elf file to .hex, and add the
 # pre-built softdevice:
 function(yotta_apply_target_rules target_type target_name)
     if(${target_type} STREQUAL "EXECUTABLE")
+        set(hex_file "${YOTTA_PROJECT_ROOT}/${target_name}.hex")
+        set(combined_hex_file "${YOTTA_PROJECT_ROOT}/${target_name}-combined.hex")
         add_custom_command(TARGET ${target_name}
             POST_BUILD
             # objcopy to hex
-            COMMAND arm-none-eabi-objcopy -O ihex ${target_name} ${target_name}.hex
+            COMMAND arm-none-eabi-objcopy -O ihex ${target_name} "${hex_file}"
             # and append the softdevice hex file
-            COMMAND ..\\..\\yotta_targets\\bbc-microbit-classic-gcc\\CMake\\srec_cat ${NRF51822_BOOTLOADER_HEX_FILE} -intel ${NRF51822_SOFTDEVICE_HEX_FILE} -intel ${target_name}.hex -intel -o ${target_name}-combined.hex -intel --line-length=44
+            COMMAND "${NRF51822_SREC_CAT}" ${NRF51822_BOOTLOADER_HEX_FILE} -intel ${NRF51822_SOFTDEVICE_HEX_FILE} -intel "${hex_file}" -intel -o "${combined_hex_file}" -intel --line-length=44
             COMMENT "hexifying and adding softdevice to ${target_name}"
             VERBATIM
         )
