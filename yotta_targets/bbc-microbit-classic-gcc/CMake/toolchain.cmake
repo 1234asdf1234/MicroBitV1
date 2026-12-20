@@ -28,6 +28,9 @@ if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Windows")
     set(NRF51822_SREC_CAT "${CMAKE_CURRENT_LIST_DIR}/srec_cat.exe")
 else()
     find_program(NRF51822_SREC_CAT srec_cat)
+    if(NOT NRF51822_SREC_CAT)
+        message(FATAL_ERROR "srec_cat not found in PATH. Install srecord (e.g. 'brew install srecord' on macOS or 'apt install srecord' on Debian/Ubuntu).")
+    endif()
 endif()
 
 # define a function for yotta to apply target-specific rules to build products,
@@ -35,14 +38,24 @@ endif()
 # pre-built softdevice:
 function(yotta_apply_target_rules target_type target_name)
     if(${target_type} STREQUAL "EXECUTABLE")
-        set(hex_file "${YOTTA_PROJECT_ROOT}/${target_name}.hex")
-        set(combined_hex_file "${YOTTA_PROJECT_ROOT}/${target_name}-combined.hex")
+        if(DEFINED YOTTA_PROJECT_ROOT)
+            set(_hex_out_dir "${YOTTA_PROJECT_ROOT}")
+        else()
+            set(_hex_out_dir "${CMAKE_CURRENT_BINARY_DIR}")
+        endif()
+        set(hex_file "${_hex_out_dir}/${target_name}.hex")
+        set(combined_hex_file "${_hex_out_dir}/${target_name}-combined.hex")
+        if(ARM_NONE_EABI_OBJCOPY)
+            set(_objcopy "${ARM_NONE_EABI_OBJCOPY}")
+        else()
+            set(_objcopy arm-none-eabi-objcopy)
+        endif()
         add_custom_command(TARGET ${target_name}
             POST_BUILD
             # objcopy to hex
-            COMMAND arm-none-eabi-objcopy -O ihex ${target_name} "${hex_file}"
+            COMMAND "${_objcopy}" -O ihex "$<TARGET_FILE:${target_name}>" "${hex_file}"
             # and append the softdevice hex file
-            COMMAND "${NRF51822_SREC_CAT}" ${NRF51822_BOOTLOADER_HEX_FILE} -intel ${NRF51822_SOFTDEVICE_HEX_FILE} -intel "${hex_file}" -intel -o "${combined_hex_file}" -intel --line-length=44
+            COMMAND "${NRF51822_SREC_CAT}" "${NRF51822_BOOTLOADER_HEX_FILE}" -intel "${NRF51822_SOFTDEVICE_HEX_FILE}" -intel "${hex_file}" -intel -o "${combined_hex_file}" -intel --line-length=44
             COMMENT "hexifying and adding softdevice to ${target_name}"
             VERBATIM
         )

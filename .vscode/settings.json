@@ -1,7 +1,6 @@
 {
     "cmake.sourceDirectory": "${workspaceFolder}",
     "cmake.buildDirectory": "${workspaceFolder}/build/cmake-root",
-    "cmake.generator": "Ninja",
     "cmake.configureSettings": {
         "CMAKE_TOOLCHAIN_FILE": "${workspaceFolder}/build/bbc-microbit-classic-gcc/toolchain.cmake",
         "CMAKE_BUILD_TYPE": "RelWithDebInfo",
@@ -10,5 +9,5 @@
     },
     "C_Cpp.default.compileCommands": "${workspaceFolder}/build/cmake-root/compile_commands.json",
     "C_Cpp.default.cppStandard": "c++11",
-    "C_Cpp.default.intelliSenseMode": "windows-gcc-arm"
+    "C_Cpp.default.intelliSenseMode": "gcc-arm"
 }
