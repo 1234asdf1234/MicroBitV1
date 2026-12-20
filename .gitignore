@@ -1,1 +1,6 @@
 **/*.o
+**/*.obj
+**/*.hex
+build/cmake-root
+CMakeFiles
+CMakeCache.txt
